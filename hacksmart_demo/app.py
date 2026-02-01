@@ -81,7 +81,7 @@ if 'voronoi_geojson' not in st.session_state or st.session_state.voronoi_geojson
 # ---------------------------------------------------------------------
 with st.sidebar:
     if os.path.exists(LOGO_PATH):
-        st.image(str(LOGO_PATH), use_container_width=True)
+        st.image(str(LOGO_PATH), width="stretch")
     else:
         st.markdown("### GREENSWAP")
     
