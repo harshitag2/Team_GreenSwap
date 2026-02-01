@@ -152,7 +152,7 @@ elif page == "Dashboard Home":
     for s in st.session_state.stations:
         folium.CircleMarker([s['lat'], s['lon']], radius=10, color='#2ecc71', fill=True, tooltip=s['name']).add_to(m)
         
-    st_folium(m, height=500, use_container_width=True)
+    st_folium(m, height=500, width=1000)
 
 elif page == "Scenario Builder":
     st.markdown("### 🛠️ Scenario Builder")
@@ -231,5 +231,5 @@ elif page == "Results Analysis":
             go.Bar(name='Baseline', x=['Wait', 'Lost', 'Util'], y=[base['avg_wait'], base['lost_swaps'], base['utilization']]),
             go.Bar(name='Scenario', x=['Wait', 'Lost', 'Util'], y=[scen['avg_wait'], scen['lost_swaps'], scen['utilization']])
         ])
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, key="res_chart")
 
