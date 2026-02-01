@@ -17,7 +17,7 @@ LOGO_PIXEL_PATH = ASSETS_DIR / "greenswap_logo_pixel.png"
 
 # Data Files
 STATIONS_FILE = DATA_DIR / "stations.json"
-FRONTEND_EXCEL = DATA_DIR / "hacksmart_frontend.xlsx"
+HACKSMART_FRONTEND_XLSX = DATA_DIR / "hacksmart_frontend.xlsx"
 FULL_DATASET_CSV = DATA_DIR / "full_dataset.csv"
 DELHI_BOUNDARY = DATA_DIR / "delhi_boundary.geojson"
 DELHI_POIS = DATA_DIR / "delhi_pois.geojson"
